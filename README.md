@@ -1,6 +1,6 @@
 1. School Network with Secure Internet Access
 
-1.1 Project Overview
+ 1.1 Project Overview
 
 This project was developed using Cisco Packet Tracer to simulate a secure school network with Internet connectivity. The network is divided into three separate sections: Staff, Students, and Guests. Each section has its own subnet and receives IP addresses automatically through DHCP.
 
