@@ -91,21 +91,21 @@ The successful ping results confirm that routing and network communication are f
  
 1.9 Project Screenshots
 
-2.0 Network Topology
+A. Network Topology
 
-![Network Topology](images/topology.png)
+![Network Topology](topology.png)
 
-A. Ping Test 1
+B. Ping Test 1
 
 Successful communication between the Student and Guest networks.
 
-![Ping Test 1](images/ping-test-1.png)
+![Ping Test 1](ping-test-1.jpg)
 
-B. Ping Test 2
+C. Ping Test 2
 
 Successful communication between the Student and Staff networks.
 
-![Ping Test 2](images/ping-test-2.png)
+![Ping Test 2](ping-test-2.jpg)
 
 
 2.1 Repository Structure
